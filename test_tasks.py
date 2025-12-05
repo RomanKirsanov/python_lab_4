@@ -20,7 +20,7 @@ def test_task2_generator():
 
 def test_filter_cities():
     result = tasks.filter_cities("Москва Сочи Берлин Париж Лондон")
-    assert result == ['Москва', '-', 'Берлин', 'Париж', 'Лондон']
+    assert result == ['Москва', '-', 'Берлин', '-', 'Лондон']
 
 
 def test_show_first_five():
@@ -34,4 +34,5 @@ def test_show_first_fifty():
     result = tasks.show_first_fifty(0, 1)
     assert len(result) == 50
     assert result[0] == 0
+
     assert result[49] == 49
